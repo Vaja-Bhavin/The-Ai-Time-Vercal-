@@ -1,0 +1,44 @@
+{
+  "interests": [
+    {
+      "id": 1,
+      "name": "Artificial Intelligence"
+    },
+    {
+      "id": 2,
+      "name": "Machine Learning"
+    },
+    {
+      "id": 3,
+      "name": "Deep Learning"
+    },
+    {
+      "id": 4,
+      "name": "Generative AI"
+    },
+    {
+      "id": 5,
+      "name": "Large Language Models (LLMs)"
+    },
+    {
+      "id": 6,
+      "name": "Natural Language Processing (NLP)"
+    },
+    {
+      "id": 7,
+      "name": "Robotics & Automation"
+    },
+    {
+      "id": 8,
+      "name": "AI Research"
+    },
+    {
+      "id": 9,
+      "name": "Open Source AI"
+    },
+    {
+      "id": 10,
+      "name": "Coding Assistants"
+    }
+  ]
+}

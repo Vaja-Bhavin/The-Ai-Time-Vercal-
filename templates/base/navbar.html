@@ -1,0 +1,36 @@
+<header class="navbar">
+    <div class="navbar__container">
+
+        <a href="{{ url_for('home') }}" class="navbar__brand">
+            <img src="{{ url_for('static', filename='images/logo1.png') }}" alt="The AI Times logo" class="navbar__logo">
+            <span class="navbar__title">The AI Times</span>
+        </a>
+
+        <nav class="navbar__nav" id="navbar-nav">
+            <ul class="navbar__links">
+                <li><a href="{{ url_for('home') }}" class="navbar__link">Home</a></li>
+                <!-- Future routes: wire up once features are implemented -->
+                <li><a href="{{ url_for('home') }}#news" class="navbar__link">Categories</a></li>
+                <li><a href="{{ url_for('home') }}#trends" class="navbar__link">Search</a></li>
+                {% if not "user_id" in session %}
+                <li><a href="/auth/login" class="navbar__link">Login</a></li>
+                <li><a href="/auth/signup" class="navbar__link">Create Account</a></li> 
+                {% endif %}
+                <li><a href="/about" class="navbar__link">About</a></li>
+                {% if "user_id" in session %}
+                <li><a href="/user/profile" class="navbar__link">Profile</a></li>
+                <li><a href="/auth/logout" class="navbar__link">Logout</a></li>
+                {% endif %}
+
+
+            </ul>
+        </nav>
+
+        <button type="button" class="navbar__toggle" id="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navbar-nav">
+            <span class="navbar__toggle-bar"></span>
+            <span class="navbar__toggle-bar"></span>
+            <span class="navbar__toggle-bar"></span>
+        </button>
+
+    </div>
+</header>
